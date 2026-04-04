@@ -14,7 +14,9 @@ const Footer = () => {
             <span className="text-3xl font-black tracking-widest text-white transition-colors duration-300">Sagarika</span>
           </div>
           <p className="text-slate-400 leading-relaxed font-light transition-colors duration-300">
-            A passionate Front-End Developer crafting beautiful, responsive, and highly interactive web experiences.
+            Delivering high-quality web solutions.<br />
+            Experienced in handling client requirements.<br />
+            Passionate about clean and efficient code.
           </p>
         </div>
 

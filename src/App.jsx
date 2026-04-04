@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import Certifications from './components/Certifications';
 import { FaDownload, FaArrowRight, FaLaptopCode, FaDatabase, FaRobot, FaNetworkWired, FaGithub, FaFolderOpen, FaVirus, FaMagic, FaUserCircle, FaShoppingBag, FaArrowUp, FaLinkedinIn } from 'react-icons/fa';
 
 const AnimatedCounter = ({ end, suffix = "" }) => {
@@ -325,8 +326,11 @@ function App() {
                 Software Engineer
               </h2>
               <p className="text-lg text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto md:mx-0 leading-relaxed font-light transition-colors duration-300">
-                I build beautiful, responsive, and performant web applications.
-                Passionate about creating seamless user experiences using modern web technologies.
+                Full Stack Developer with 1 year of experience crafting modern web applications.
+                Skilled in React.js, Angular, and Python, I build responsive, scalable, and user-focused solutions.
+                I have hands-on experience working with clients, understanding their requirements, and delivering projects that align with their goals.
+                Passionate about clean code, performance optimization, and creating impactful digital experiences.
+
               </p>
 
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-5">
@@ -393,7 +397,7 @@ function App() {
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-10 border-t border-slate-200 dark:border-slate-700">
                     <div className="group cursor-default">
                       <h3 className="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-cyan-500 mb-1 group-hover:scale-110 transition-transform origin-left">
-                        <AnimatedCounter end={2} suffix="+" />
+                        <AnimatedCounter end={1} suffix="+" />
                       </h3>
                       <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-widest transition-colors duration-300">Years Exp.</p>
                     </div>
@@ -506,7 +510,7 @@ function App() {
                 </div>
                 <div className="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-lg hover:shadow-teal-100 dark:hover:shadow-teal-900/50 transition-all duration-300">
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between space-y-2 sm:space-y-0 mb-2">
-                    <div className="font-bold text-xl text-slate-800 dark:text-slate-100 transition-colors duration-300">Frontend Developer Intern</div>
+                    <div className="font-bold text-xl text-slate-800 dark:text-slate-100 transition-colors duration-300">Frontend Developer </div>
                     <time className="font-mono text-xs font-bold px-3 py-1 bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 rounded-full border border-teal-100 dark:border-teal-800 uppercase tracking-widest transition-colors duration-300">Dec 2025 - Feb 2026</time>
                   </div>
                   <div className="text-cyan-600 dark:text-cyan-400 text-sm font-semibold mb-4 tracking-wide transition-colors duration-300">Hyper Digitech Group Pvt Ltd</div>
@@ -535,6 +539,9 @@ function App() {
 
           </div>
         </section>
+
+        {/* Certifications Section */}
+        <Certifications />
 
         {/* Projects Section */}
         <section id="projects" className="py-24 bg-slate-50 dark:bg-slate-800/50 px-6 transition-colors duration-300">
@@ -614,7 +621,7 @@ function App() {
                     <FaUserCircle />
                   </div>
                   <div className="flex gap-3">
-                    <a href="#" className="text-slate-400 hover:text-purple-500 transform hover:-translate-y-1 transition-all duration-300 text-xl" title="Source Code">
+                    <a href="https://github.com/SagarikaMishra99/Sagarika-Portfolio-React.js" className="text-slate-400 hover:text-purple-500 transform hover:-translate-y-1 transition-all duration-300 text-xl" title="Source Code">
                       <FaGithub />
                     </a>
                   </div>
